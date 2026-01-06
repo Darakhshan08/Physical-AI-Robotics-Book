@@ -9,6 +9,10 @@ dependencies = [
     "qdrant-client",
     "python-dotenv",
     "lxml",
+    "fastapi",
+    "uvicorn[standard]",
+    "Jinja2",
+    "python-multipart",
 ]
 
 [project.optional-dependencies]

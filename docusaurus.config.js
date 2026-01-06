@@ -19,6 +19,8 @@ const config = {
   url: 'https://physical-ai-robotics-book-inky.vercel.app',
   baseUrl: '/',
 
+  clientModules: [require.resolve('./src/clientModules/chatbot.js')],
+
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   // organizationName: 'Darakhshan08',

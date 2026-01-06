@@ -1,0 +1,63 @@
+openapi: 3.0.0
+info:
+  title: Physical AI Robotics Book RAG Chatbot API
+  description: API for answering questions about the Physical AI Robotics Book content.
+  version: 1.0.0
+
+paths:
+  /chat:
+    post:
+      summary: Process a user query
+      description: >-
+        Accepts a user's question and optionally a block of selected text. 
+        If selected text is provided, the query is answered based only on that context.
+        Otherwise, a RAG pipeline is used to answer from the entire book.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                question:
+                  type: string
+                  description: The user's question.
+                  example: "What is a URDF?"
+                selected_text:
+                  type: string
+                  description: A block of text selected by the user in the frontend. If provided, this is used as the sole context for the answer.
+                  example: "A URDF is an XML file format used in ROS to describe all elements of a robot."
+              required:
+                - question
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  answer:
+                    type: string
+                    description: The agent's generated answer.
+                    example: "A URDF (Unified Robot Description Format) is an XML file used in ROS to describe the physical properties of a robot."
+        '400':
+          description: Bad Request
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  detail:
+                    type: string
+                    example: "Question cannot be empty."
+        '500':
+          description: Internal Server Error
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  detail:
+                    type: string
+                    example: "An error occurred while processing the request."

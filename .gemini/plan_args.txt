@@ -1,0 +1,32 @@
+
+/sp.plan Plan retrieval and validation of vectorized book content from Qdrant
+
+Technical scope:
+- Initialize Qdrant client and connect to existing collection
+- Define a semantic query interface using Cohere embeddings
+- Perform similarity searches with configurable top-k results
+- Validate returned payload structure and metadata fields
+- Log and inspect retrieval quality for multiple test queries
+- Add basic error handling for empty or low-confidence results
+
+Deliverables:
+- Retrieval function/module
+- Test queries with logged outputs
+- Verification checklist confirming data correctness
+- Clear signal that vector store is ready for agent integration
+
+Exclusions:
+- No FastAPI routes
+- No OpenAI / Agents SDK usage
+- No frontend hooks
+
+
+## Folder Structure
+```text
+backend/
+├── .env                  # Cohere & Qdrant credentials
+├── main.py               # Entry point / manual test runner
+├── retrieve.py           # Core retrieval + reranking logic
+├── pyproject.toml        # Dependencies
+└── README.md             # Usage & validation notes
+```
