@@ -9,8 +9,18 @@ lerna-debug.log*
 .pnp.js
 
 # Docusaurus
-# .docusaurus/
-# build/
+.docusaurus/
+build/
+
+# Logs
+*.log
+*.log*
+logs
+*.log.
+*.log.*
+
+# Environment variables
+.env.local
 
 # Python
 __pycache__/

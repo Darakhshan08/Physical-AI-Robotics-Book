@@ -1,0 +1,117 @@
+.chatbot-floating-icon {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #007bff;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.chatbot-window {
+  position: fixed;
+  bottom: 100px;
+  right: 20px;
+  width: 350px;
+  height: 500px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+}
+
+.chatbot-header {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  background-color: #f7f7f7;
+  border-radius: 10px 10px 0 0;
+}
+
+.chatbot-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.chatbot-messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chatbot-message {
+  padding: 8px 12px;
+  border-radius: 18px;
+  max-width: 80%;
+}
+
+.chatbot-message.user {
+  align-self: flex-end;
+  background-color: #007bff;
+  color: white;
+}
+
+.chatbot-message.agent {
+  align-self: flex-start;
+  background-color: #e9ecef;
+  color: black;
+}
+
+.chatbot-loading {
+  align-self: flex-start;
+  color: #666;
+}
+
+.chatbot-input-form {
+  padding: 10px;
+  border-top: 1px solid #eee;
+  display: flex;
+}
+
+.chatbot-input-form input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 18px;
+  border: 1px solid #ccc;
+  flex: 1;
+  margin-right: 10px;
+}
+
+.chatbot-input-form button {
+  padding: 8px 15px;
+  border-radius: 18px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.selection-menu {
+  position: absolute;
+}
+
+.selection-menu button {
+  z-index: 1100; /* Higher than chatbot */
+  padding: 8px 12px;
+  background-color: #333;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  border: none;
+  font-size: 14px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}

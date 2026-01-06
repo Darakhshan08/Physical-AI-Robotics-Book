@@ -7,11 +7,11 @@ export default {
   "title": "Physical AI & Humanoid Robotics",
   "tagline": "From Digital Brain to Physical Body",
   "favicon": "img/favicon.ico",
-  "url": "https://Darakhshan08.github.io",
+  "url": "https://physical-ai-robotics-book-inky.vercel.app",
   "baseUrl": "/",
-  "organizationName": "Darakhshan08",
-  "projectName": "Physical-AI-Humanoid-Robotics-Book",
-  "deploymentBranch": "gh-pages",
+  "clientModules": [
+    "D:\\D\\Gov\\4rth_semester\\work\\Physical-AI-Robotics-Book\\src\\clientModules\\chatbot.js"
+  ],
   "trailingSlash": false,
   "onBrokenLinks": "warn",
   "i18n": {
@@ -106,7 +106,7 @@ export default {
           ]
         }
       ],
-      "copyright": "Copyright © 2025 Physical AI & Humanoid Robotics Book. Built with Docusaurus."
+      "copyright": "Copyright © 2026 Physical AI & Humanoid Robotics Book. Built with Docusaurus."
     },
     "prism": {
       "theme": {
@@ -374,7 +374,6 @@ export default {
   "scripts": [],
   "headTags": [],
   "stylesheets": [],
-  "clientModules": [],
   "titleDelimiter": "|",
   "noIndex": false,
   "markdown": {

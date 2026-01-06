@@ -35,3 +35,12 @@ Execute the `main.py` script to start the ingestion process.
 ```bash
 python main.py
 ```
+
+## Run the RAG Agent Script
+
+Execute the `rag_agent.py` script to interact with the RAG agent. Ensure you have the following environment variables set in your `.env` file: `OPENROUTER_API_KEY`, `QDRANT_URL`, `QDRANT_API_KEY`, `QDRANT_COLLECTION_NAME`, and `COHERE_API_KEY`.
+
+```bash
+python rag_agent.py "Your query here"
+```
+
